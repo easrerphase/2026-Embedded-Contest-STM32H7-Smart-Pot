@@ -1,0 +1,6 @@
+healthy
+leaf_curl_down
+leaf_curl_up
+leaf_edge_burn
+leaf_spot
+yellowing

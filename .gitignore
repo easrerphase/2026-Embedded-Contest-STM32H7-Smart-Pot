@@ -1,0 +1,16 @@
+# Original archive (extracted to 1.8/)
+1.8.2.zip
+
+# STM32CubeIDE build outputs
+1.8/Debug/
+1.8/Release/
+
+# Office lock files & Python cache
+~$*
+__pycache__/
+*.pyc
+
+# Windows shortcuts, raw camera test captures & STEdgeAI temp run logs
+*.lnk
+1.8/tools/captures_jpeg/
+1.8/.ai/run/

@@ -1,0 +1,20 @@
+{
+  "toolchain": "STM32CubeIDE",
+  "variant": "ApplicationTemplate",
+  "fromMx": true,
+  "isGenerated": true,
+  "name": "1",
+  "createdAt": 1782925882207,
+  "lastModified": 1783252085438,
+  "lastAccessed": 1783252085438,
+  "type": "MxProject",
+  "mcu": "STM32H743IIT6",
+  "ioc": "",
+  "generator": "STM32CubeMX1",
+  "uartInstance": {
+    "rxpin": "PA10",
+    "txpin": "PA9",
+    "usart": "USART1",
+    "baudrate": 115200
+  }
+}
