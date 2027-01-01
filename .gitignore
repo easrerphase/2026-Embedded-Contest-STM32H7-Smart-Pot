@@ -14,3 +14,13 @@ __pycache__/
 *.lnk
 1.8/tools/captures_jpeg/
 1.8/.ai/run/
+
+# Redundant PPT template, verbose dev docs & auto-generated CubeAI reports/cache
+ppt模板(2).pptx
+1.8/docs/
+1.8/README.md
+1.8/CubeMX_Protect/README.md
+1.8/SDRAM_PORT_PACKAGE/README.md
+1.8/tools/README.md
+1.8/X-CUBE-AI/App/*_generate_report.txt
+1.8/.ai/
